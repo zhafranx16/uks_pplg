@@ -25,8 +25,8 @@ class SiswaController extends Controller
             'nama' => 'required|string|max:255',
             'kelas' => 'required|string|max:50',
             'jurusan' => 'required|string|max:100',
-            'jenis_kelamin' => 'required|in:L,P,Laki-laki,Perempuan',
-            'no_hp' => 'required|string|max:20',
+            'jenis_kelamin' => 'required|in:L,P',
+            'no_hp' => 'required|regex:/^[0-9]{10,20}$/',
         ]);
 
         Siswa::create($validated);
@@ -46,8 +46,8 @@ class SiswaController extends Controller
             'nama' => 'required|string|max:255',
             'kelas' => 'required|string|max:50',
             'jurusan' => 'required|string|max:100',
-            'jenis_kelamin' => 'required|in:L,P,Laki-laki,Perempuan',
-            'no_hp' => 'required|string|max:20',
+            'jenis_kelamin' => 'required|in:L,P',
+            'no_hp' => 'required|regex:/^[0-9]{10,20}$/',
         ]);
 
         $siswa->update($validated);

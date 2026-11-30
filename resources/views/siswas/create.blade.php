@@ -22,7 +22,7 @@
             </select>
         </label>
         <label class="block text-sm">No. HP
-            <input name="no_hp" value="{{ old('no_hp') }}" required class="mt-1 w-full border rounded-lg p-2">
+            <input name="no_hp" type="tel" inputmode="numeric" pattern="[0-9]{10,20}" maxlength="20" value="{{ old('no_hp') }}" required class="mt-1 w-full border rounded-lg p-2">
         </label>
         <div class="flex justify-end gap-2">
             <a href="{{ route('siswas.index') }}" class="border px-4 py-2 rounded-lg">Batal</a>

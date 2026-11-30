@@ -17,14 +17,14 @@
         </label>
         <label class="block text-sm">Jenis Kelamin
             <select name="jenis_kelamin" required class="mt-1 w-full border rounded-lg p-2">
-                <option value="L" @selected(old('jenis_kelamin', $siswa->jenis_kelamin)==='L')>Laki-laki
+                <option value="L" @selected(old('jenis_kelamin', $siswa->jenis_kelamin)==='L' || old('jenis_kelamin', $siswa->jenis_kelamin)==='Laki-laki')>Laki-laki
                 </option>
-                <option value="P" @selected(old('jenis_kelamin', $siswa->jenis_kelamin)==='P')>Perempuan
+                <option value="P" @selected(old('jenis_kelamin', $siswa->jenis_kelamin)==='P' || old('jenis_kelamin', $siswa->jenis_kelamin)==='Perempuan')>Perempuan
                 </option>
             </select>
         </label>
         <label class="block text-sm">No. HP
-            <input name="no_hp" value="{{ old('no_hp', $siswa->no_hp) }}" required class="mt-1 w-full border rounded-lg p-2">
+            <input name="no_hp" type="tel" inputmode="numeric" pattern="[0-9]{10,20}" maxlength="20" value="{{ old('no_hp', $siswa->no_hp) }}" required class="mt-1 w-full border rounded-lg p-2">
         </label>
         <div class="flex justify-end gap-2">
             <a href="{{ route('siswas.index') }}" class="border px-4 py-2 rounded-lg">Batal</a>

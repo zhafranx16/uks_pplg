@@ -46,7 +46,7 @@ class ObatController extends Controller
             'kategori' => 'nullable|string|max:255',
             'satuan' => 'required|string|max:50',
             'stok' => 'required|integer|min:0',
-            'tanggal_kadaluarsa' => 'nullable|date',
+            'tanggal_kadaluarsa' => 'required|date',
         ]);
 
         Obat::create($validated);
@@ -67,7 +67,7 @@ class ObatController extends Controller
             'kategori' => 'nullable|string|max:255',
             'satuan' => 'required|string|max:50',
             'stok' => 'required|integer|min:0',
-            'tanggal_kadaluarsa' => 'nullable|date',
+            'tanggal_kadaluarsa' => 'required|date',
         ]);
 
         $obat->update($validated);

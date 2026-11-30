@@ -29,7 +29,7 @@
                 <td class="px-5 py-4 text-gray-900">{{ $siswa->nama }}</td>
                 <td class="px-5 py-4 text-gray-700">{{ $siswa->kelas }}</td>
                 <td class="px-5 py-4 text-gray-700">{{ $siswa->jurusan }}</td>
-                <td class="px-5 py-4 text-gray-700">{{ $siswa->jenis_kelamin }}</td>
+                <td class="px-5 py-4 text-gray-700">{{ $siswa->jenis_kelamin === 'L' || $siswa->jenis_kelamin === 'Laki-laki' ? 'Laki-laki' : 'Perempuan' }}</td>
                 <td class="px-5 py-4 text-gray-700">{{ $siswa->no_hp }}</td>
                 <td class="px-5 py-4 text-right whitespace-nowrap">
                     <a href="{{ route('siswas.edit', $siswa) }}" class="rounded-md border border-gray-300 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 hover:bg-gray-50">Edit</a>
